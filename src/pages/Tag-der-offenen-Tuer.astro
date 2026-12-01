@@ -34,12 +34,9 @@ const posters = {
   oberstufe: { img: "assets/tdot/plakat-einladung-oberstufe.jpg", label: "Plakat „Einladung zur Oberstufe“ vergrößern", alt: "Plakat: Einladung zum Tag der offenen Tür, Informationen zur gymnasialen Oberstufe. Wo, wer, was und wann auf einen Blick." },
 };
 
-// Flyer zum Tag der offenen Tür (Bilder aus den Druck-PDFs, Stand 27.11.2026)
+// Tagesprogramm zum Tag der offenen Tür (Bild aus dem Druck-PDF, Stand 27.11.2026)
 const flyers = {
   tag: { img: "assets/tdot/tagesflyer-tdot-2026.jpg", label: "Tagesprogramm zum Tag der offenen Tür vergrößern", alt: "Tagesprogramm zum Tag der offenen Tür am 5. Dezember 2026 von 10 bis 14 Uhr: alle Mitmachangebote mit Räumen, zum Beispiel Wort-Art, Mathe-Magie, Forscher hoch 2, Mikroskopieren, Escape-Room, 3D-Druck, Weihnachtslieder-Challenge und Philharmonie: Musikinstrumente kennenlernen in der Aula. Dazu Beratung zur Oberstufe, Einblicke in die neue Klasse 5 und das Aulaprogramm: 10 Uhr Auftakt mit Oberbürgermeister Kufen, 10:30 Uhr Musikinstrumente kennenlernen, 11:45 Uhr Talentshow und offene Probe, 12:45 Uhr Schulsong, 13 Uhr Poetry Slam und WortArt." },
-  aussen: { img: "assets/tdot/schulflyer-aussen.jpg", label: "Schulflyer, Außenseite, vergrößern", alt: "Schulflyer der UNESCO-Schule Essen, Außenseite: Titel „Hier wächst Zukunft. Hier wächst du. Lerne uns kennen!“ mit Foto lachender Schülerinnen und Schüler im Flur, unsere Werte und Kompetenzen, der Weg zu uns und die nächsten Schritte bis zur Anmeldung." },
-  innen: { img: "assets/tdot/schulflyer-innen.jpg", label: "Schulflyer, Innenseite, vergrößern", alt: "Schulflyer der UNESCO-Schule Essen, Innenseite: Unser Start mit Klasse 5, die Profile WortArt+ und Forscher², Erasmus+-Fahrten nach Paris und das Zitat einer Lehrkraft: „Wenn Kinder hier Mut entwickeln, neugierig bleiben und spüren, dass sie ihren Weg selbst gestalten können – das ist für mich das Größte.“" },
-  pdf: "assets/tdot/schulflyer-unesco-schule-essen.pdf",
 };
 ---
 <BaseLayout
@@ -133,22 +130,10 @@ const flyers = {
   .tdo-note a{color:var(--bordeaux);font-weight:600;}
   .tdo-poster{position:sticky;top:120px;}
 
-  /* Flyer: Tagesprogramm groß, Schulflyer daneben mit Download */
+  /* Tagesprogramm */
   .tdo-flyer{background:#fff;padding:calc(var(--space-section) * 0.6) 0;border-bottom:1px solid var(--hairline);scroll-margin-top:110px;}
-  .tdo-flyer-grid{display:grid;grid-template-columns:minmax(0,8fr) minmax(0,4fr);gap:56px;align-items:start;margin-top:28px;}
-  .tdo-flyer figure{margin:0;}
+  .tdo-flyer figure{margin:28px 0 0;max-width:980px;}
   .tdo-flyer figcaption{font-family:var(--sans);font-size:14px;line-height:1.55;color:var(--stein);margin-top:14px;}
-  .tdo-flyer-side .tdo-subhead{margin-top:0;}
-  .tdo-flyer-pages{display:grid;gap:18px;margin-bottom:26px;}
-  .tdo-flyer-side .btn{width:100%;justify-content:center;}
-  .tdo-flyer-side .size{display:block;margin-top:10px;text-align:center;font-family:var(--sans);font-size:13px;color:var(--stein);}
-  @media (max-width:960px){
-    .tdo-flyer-grid{grid-template-columns:1fr;gap:40px;}
-    .tdo-flyer-pages{grid-template-columns:1fr 1fr;}
-  }
-  @media (max-width:560px){
-    .tdo-flyer-pages{grid-template-columns:1fr;}
-  }
   .tdo-lightbox.wide{max-width:min(96vw, 1500px);}
 
   /* Lightbox für die Plakate */
@@ -236,33 +221,18 @@ const flyers = {
   lede="Am 5. Dezember 2026 öffnen wir unsere Türen. Wir laden alle interessierten Kinder der 4. Klassen mit ihren Eltern und SchülerInnen der Stufe 10 ein, sich ein Bild von uns und unserem Schulleben zu machen."
 />
 
-<!-- ===================== PROGRAMM UND FLYER ===================== -->
+<!-- ===================== PROGRAMM ===================== -->
 <section class="tdo-flyer" id="programm" aria-labelledby="tdo-flyer-h">
   <div class="container">
-    <span class="tdo-section-kicker">Programm und Flyer</span>
+    <span class="tdo-section-kicker">Programm</span>
     <h2 class="tdo-h2" id="tdo-flyer-h">Der Tag auf einen Blick</h2>
     <p class="tdo-lead">Alle Angebote mit Räumen und das Programm in der Aula. Zum Vergrößern einfach auf das Bild klicken.</p>
-    <div class="tdo-flyer-grid">
-      <figure>
-        <button type="button" class="tdo-poster-link" data-wide data-full={link(flyers.tag.img)} data-alt={flyers.tag.alt} aria-label={flyers.tag.label}>
-          <img src={link(flyers.tag.img)} alt={flyers.tag.alt} width="2000" height="1415" loading="lazy">
-        </button>
-        <figcaption>Tagesprogramm für Samstag, 5. Dezember 2026, 10 bis 14 Uhr</figcaption>
-      </figure>
-      <aside class="tdo-flyer-side" aria-label="Schulflyer">
-        <h3 class="tdo-subhead">Unser Schulflyer</h3>
-        <div class="tdo-flyer-pages">
-          <button type="button" class="tdo-poster-link" data-wide data-full={link(flyers.aussen.img)} data-alt={flyers.aussen.alt} aria-label={flyers.aussen.label}>
-            <img src={link(flyers.aussen.img)} alt={flyers.aussen.alt} width="2000" height="1415" loading="lazy">
-          </button>
-          <button type="button" class="tdo-poster-link" data-wide data-full={link(flyers.innen.img)} data-alt={flyers.innen.alt} aria-label={flyers.innen.label}>
-            <img src={link(flyers.innen.img)} alt={flyers.innen.alt} width="2000" height="1415" loading="lazy">
-          </button>
-        </div>
-        <a class="btn btn-primary" href={link(flyers.pdf)} download>Schulflyer herunterladen <span class="arrow">↓</span></a>
-        <span class="size">PDF, 1,3 MB</span>
-      </aside>
-    </div>
+    <figure>
+      <button type="button" class="tdo-poster-link" data-wide data-full={link(flyers.tag.img)} data-alt={flyers.tag.alt} aria-label={flyers.tag.label}>
+        <img src={link(flyers.tag.img)} alt={flyers.tag.alt} width="2000" height="1415" loading="lazy">
+      </button>
+      <figcaption>Tagesprogramm für Samstag, 5. Dezember 2026, 10 bis 14 Uhr</figcaption>
+    </figure>
   </div>
 </section>
 
