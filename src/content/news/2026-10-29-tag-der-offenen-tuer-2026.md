@@ -24,7 +24,7 @@ Sie lernen die Lehrkräfte der neuen 5. Klassen im persönlichen Gespräch kenne
 
 Für die Kinder gibt es viel zum Mitmachen:
 
-- **Instrumente kennenlernen** mit Musikerinnen und Musikern
+- **Instrumente kennenlernen**: Gastvorspiel und Instrumentenvorstellung mit den Essener Philharmonikern
 - **Mikroskopieren** im neuen Biologieraum
 - **Experimente**: forschen wie im Profil Forscher²
 - **Theater**: Szenen aus dem Profil WortArt⁺
