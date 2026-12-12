@@ -22,8 +22,7 @@ bald müssen Sie entscheiden, wie es nach der Grundschule weitergeht. Dazu haben
 Eingeladen sind alle Eltern, auch wenn Sie noch nicht wissen, wo Sie Ihr Kind anmelden. Im zweiten Teil stellen wir die UNESCO-Schule vor.
 
 **Wann:** Mittwoch, 20. Januar 2027, 19 Uhr\
-**Wo:** Aula der UNESCO-Schule Essen, Steinmetzstr. 9, 45139 Essen\
-**Mehr Infos:** [unesco-schule-essen.de/Anmeldung.html](/Anmeldung.html)
+**Wo:** Aula der UNESCO-Schule Essen, Steinmetzstr. 9, 45139 Essen
 
 Wir freuen uns auf Sie.
 
