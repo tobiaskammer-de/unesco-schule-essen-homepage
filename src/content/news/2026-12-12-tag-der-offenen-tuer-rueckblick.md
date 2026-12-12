@@ -3,10 +3,11 @@ title: "Volles Haus am Tag der offenen Tür"
 date: 2026-12-12
 category: "Allgemein"
 excerpt: "Am 5. Dezember war bei uns jeder Flur in Bewegung: Viertklässler mit ihren Eltern, Jugendliche aus der Klasse 10, viele Ehemalige und Oberbürgermeister Thomas Kufen, der sich sichtlich beeindruckt zeigte."
-coverImage: "/assets/news/2026-12-12-tdot-rueckblick-2.jpg"
-coverAlt: "Blick von hinten in die voll besetzte Aula, auf der Bühne spricht Oberbürgermeister Thomas Kufen sein Grußwort"
-showCoverInArticle: false
+coverImage: "/assets/news/2026-12-12-tdot-rueckblick-gruppe.jpg"
+coverAlt: "Gruppenfoto auf der Aulabühne: Oberbürgermeister Thomas Kufen in der Mitte, umgeben von Schülerinnen, Schülern und Lehrkräften der UNESCO-Schule"
+showCoverInArticle: true
 author: "UNESCO-Schule Essen"
+pinnedUntil: 2026-12-22
 draft: false
 ---
 
@@ -29,7 +30,7 @@ Danach verteilten sich die Familien im ganzen Haus. Im Profil **Forscher²** wur
   <a href="/assets/news/2026-12-12-tdot-rueckblick-6.jpg"><img src="/assets/news/2026-12-12-tdot-rueckblick-6.jpg" alt="Fertiges Insektenhotel: eine blau bemalte Dose, gefüllt mit Zapfen und Holzstäbchen, hängt an einer Schnur" loading="lazy" style="width:100%;aspect-ratio:3/2;object-fit:cover;margin:0;display:block;" /></a>
 </div>
 
-*Fotos 1 bis 4: Pascal Brenzel. Fotos 5 und 6: Profil Forscher².*
+*Titelbild und Fotos 1 bis 4: Pascal Brenzel. Fotos 5 und 6: Profil Forscher².*
 
 ## Kaffee, Kuchen und ein Wiedersehen
 
