@@ -4,6 +4,8 @@ date: 2026-11-27
 category: "Aus dem Unterricht"
 excerpt: "Mit einem Poetry Slam, Plakaten zu Essener NS-Opfern und Raum für eigene Gedanken hat der Zusatzkurs Geschichte von Frau Schmale am 15. November 2026 die Feierstunde zum Volkstrauertag auf dem Essener Parkfriedhof gestaltet."
 coverImage: "/assets/news/2026-11-27-volkstrauertag-kranz.jpg"
+coverInHero: true
+coverPosition: "50% 78%"
 coverAlt: "Ein Kranz aus Tannengrün mit roter Schleife vor einem alten Gedenkstein auf dem Parkfriedhof Essen, ringsum rote Grablichter auf den Grabplatten im Rasen."
 showCoverInArticle: true
 author: "UNESCO-Schule Essen"

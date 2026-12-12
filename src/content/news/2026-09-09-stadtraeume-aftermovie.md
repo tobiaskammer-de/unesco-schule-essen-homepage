@@ -4,6 +4,7 @@ date: 2026-09-09
 category: "Kooperation"
 excerpt: "Von den allerersten Proben bis zur Premiere im Aalto-Theater: Monate voller Ideen, Musik und Bühnenmomente in zweieinhalb Minuten. Film ab für „StadTräume“!"
 coverImage: "/assets/news/2026-09-09-stadtraeume-aftermovie-cover.jpg"
+coverInHero: true
 coverAlt: "Zwei Schülerinnen und Schüler als Silhouetten reichen sich vor einer blau leuchtenden Bühnenwand die Hände, dahinter jubelnde Schatten mit erhobenen Armen"
 author: "UNESCO-Schule Essen"
 video:

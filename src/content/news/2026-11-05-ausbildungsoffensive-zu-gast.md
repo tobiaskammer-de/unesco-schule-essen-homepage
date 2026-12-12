@@ -4,6 +4,8 @@ date: 2026-11-05
 category: "Kooperation"
 excerpt: "Gesundheitswesen, Finanzwirtschaft, Energieversorgung und Flächenmanagement: Bei der Sek-II-Tour der Ausbildungsoffensive haben gut 80 Schülerinnen und Schüler junge Nachwuchskräfte aus vier Unternehmen der Region kennengelernt."
 coverImage: "/assets/news/2026-11-05-ausbildungsoffensive-1.jpg"
+coverInHero: true
+coverPosition: "50% 72%"
 coverAlt: "Azubi-Talk: Vier junge Nachwuchskräfte und die Moderatorin sitzen mit Mikrofonen auf Barhockern auf der Bühne, links und rechts stehen Banner der Ausbildungsoffensive. Im Vordergrund sind Schülerinnen und Schüler von hinten zu sehen."
 showCoverInArticle: true
 author: "UNESCO-Schule Essen"

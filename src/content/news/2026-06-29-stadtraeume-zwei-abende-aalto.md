@@ -4,6 +4,7 @@ date: 2026-06-29
 category: "Kooperation"
 excerpt: "Zwei Aufführungsabende im Aalto-Theater, gemeinsam mit Profis, tosender Applaus: Unser Bühnenprojekt „StadTräume“ ist Wirklichkeit geworden. Ein überwältigtes Dankeschön an alle, die Teil davon waren."
 coverImage: "/assets/news/2026-06-29-stadtraeume-cover.jpg"
+coverInHero: true
 coverAlt: "Schülerinnen und Schüler als Silhouetten vor einer blau ausgeleuchteten Bühnenwand des Aalto-Theaters, rechts eine große Schattenfigur"
 author: "UNESCO-Schule Essen"
 draft: false

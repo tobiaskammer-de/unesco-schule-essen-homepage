@@ -4,6 +4,7 @@ date: 2026-06-17
 category: "Kooperation"
 excerpt: "Zum ersten Mal in Kostümen, vor echter Kulisse und mit voller Bühnentechnik: Unsere „StadTräume“ hatten ihren ersten Probentag im Aalto-Theater. Die Vorfreude auf die Uraufführung am 25. und 26. Juni 2026 wächst mit jeder Probe."
 coverImage: "/assets/news/2026-06-17-stadtraeume-probe-cover.jpg"
+coverInHero: true
 coverAlt: "Schülerinnen und Schüler in Kostümen mit Taschenlampen auf der beleuchteten Bühne des Aalto-Theaters, im Hintergrund eine märchenhafte Burgkulisse"
 author: "UNESCO-Schule Essen"
 draft: false

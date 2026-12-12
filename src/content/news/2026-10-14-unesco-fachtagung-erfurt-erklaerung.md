@@ -4,6 +4,7 @@ date: 2026-10-14
 category: "Allgemein"
 excerpt: "Auf ihrer Fachtagung in Erfurt haben die UNESCO-Projektschulen eine gemeinsame Erklärung verabschiedet: ein klares Bekenntnis zu Demokratie, Menschenrechten und einer chancengerechten, inklusiven Bildung. Als UNESCO-Schule Essen stehen wir voll dahinter."
 coverImage: "/assets/news/2026-10-14-unesco-fachtagung-erfurt-cover.jpg"
+coverInHero: true
 coverAlt: "Viele Hände in bunten Pullovern liegen in der Mitte eines Kreises übereinander"
 author: "UNESCO-Schule Essen"
 draft: false

@@ -4,6 +4,7 @@ date: 2026-10-14
 category: "Aus dem Unterricht"
 excerpt: "Der Zusatzkurs Geschichte von Frau Schmale besuchte die Gedenkstätten für Opfer des Nationalsozialismus auf dem Essener Parkfriedhof. Der Kurs erforscht Biographien von Essener NS-Opfern und gestaltet die Gedenkveranstaltung am Volkstrauertag mit."
 coverImage: "/assets/news/2026-10-14-parkfriedhof-cover.jpg"
+coverInHero: true
 coverAlt: "Efeubewachsene Trauerhalle des Parkfriedhofs in Essen-Huttrop mit steinernem Portal"
 author: "UNESCO-Schule Essen"
 draft: false

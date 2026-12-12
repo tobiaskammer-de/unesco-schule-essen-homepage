@@ -4,6 +4,8 @@ date: 2026-03-16
 category: Ausstellung
 excerpt: 'Was für ein inspirierender Auftakt: Die Pop-Up-Ausstellung ist mit einer tollen Vernissage gestartet. Besonders stolz sind wir auf die Beiträge unserer UNESCO-Schülerinnen und -Schüler.'
 coverImage: /assets/news/phosphor.utils.elfsightcdn.com.jpeg
+coverInHero: true
+coverPosition: "50% 8%"
 coverAlt: Vernissage Weststadthalle Essen – Pop-Up-Ausstellung politische Kunst
 author: Kunst-Fachschaft
 draft: false

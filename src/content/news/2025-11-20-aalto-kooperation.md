@@ -4,6 +4,7 @@ date: 2025-11-20
 category: "Kooperation"
 excerpt: "Gemeinsam mit dem Aalto-Musiktheater und den Essener Philharmonikern erarbeiten Schülerinnen und Schüler ein interdisziplinäres Bühnenprojekt — von der Textproduktion über Bildkomposition bis zur Musik."
 coverImage: "/assets/news/2025-11-20-aalto-cover.png"
+coverInHero: true
 coverAlt: "Aalto-Theater Essen, Außenansicht"
 author: "Musik- und Deutsch-Fachschaft"
 draft: false

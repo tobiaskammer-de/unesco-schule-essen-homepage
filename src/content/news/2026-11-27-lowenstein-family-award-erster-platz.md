@@ -4,6 +4,8 @@ date: 2026-11-27
 category: "Wettbewerb"
 excerpt: "Die Projektgruppe Lowenstein-Award hat mit ihrem Kunstprojekt zu Chawa Markowitz (vormals Eva Bacharach) den ersten Preis gewonnen. Verliehen wurde er am 26. November 2026 in der Alten Synagoge Essen."
 coverImage: "/assets/news/2026-11-27-lowenstein-award-gruppe.jpg"
+coverInHero: true
+coverPosition: "50% 12%"
 coverAlt: "Die Projektgruppe mit ihren Lehrkräften in der Alten Synagoge Essen. Eine Schülerin hält die Urkunde, auf dem Tisch davor liegen das Poesiealbum, ein alter Koffer und zwei Puppen aus dem Projekt."
 showCoverInArticle: true
 author: "UNESCO-Schule Essen"

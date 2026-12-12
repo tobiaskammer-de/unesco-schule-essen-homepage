@@ -4,6 +4,7 @@ date: 2026-05-04
 category: Allgemein
 excerpt: Die ehrenamtliche Reinigungsaktion „SauberZauber" der Stadt Essen fand wieder statt. Auch unsere Klasse 7a und die IVK 1 haben rund um die Schule mit angepackt – und gewannen Kinogutscheine.
 coverImage: /assets/news/sauberzauber2.jpeg
+coverInHero: true
 coverAlt: Teilnehmergruppen der SauberZauber-Aktion vor einem Entsorgungsfahrzeug der EBE
 author: Rebecca Munsch
 draft: false
