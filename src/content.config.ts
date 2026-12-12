@@ -34,6 +34,15 @@ const news = defineCollection({
      * z. B. bei quadratischen Motiven, die im 16:9-Kopf beschnitten würden.
      */
     showCoverInArticle: z.boolean().default(true),
+    /**
+     * Coverbild als Hintergrund in den Seitenkopf legen (wie auf den
+     * Rubrikseiten, z. B. Berufsorientierung): Überschrift und Teaser stehen
+     * dann hell auf dem abgedunkelten Foto. Nur für Querformat-Fotos, deren
+     * Motiv in der Bildmitte liegt. Ersetzt das Bild unter dem Kopf.
+     */
+    coverInHero: z.boolean().default(false),
+    /** Bildausschnitt im Seitenkopf, CSS object-position, z. B. "50% 40%". */
+    coverPosition: z.string().optional(),
     author: z.string().optional(),
     /**
      * Optionaler Musik-Player im Artikel (selbst gehostete MP3, kein Spotify-

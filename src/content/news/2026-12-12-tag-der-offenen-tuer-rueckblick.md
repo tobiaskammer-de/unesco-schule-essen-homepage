@@ -6,6 +6,8 @@ excerpt: "Am 5. Dezember war bei uns jeder Flur in Bewegung: Viertklässler mit 
 coverImage: "/assets/news/2026-12-12-tdot-rueckblick-gruppe.jpg"
 coverAlt: "Gruppenfoto auf der Aulabühne: Oberbürgermeister Thomas Kufen in der Mitte, umgeben von Schülerinnen, Schülern und Lehrkräften der UNESCO-Schule"
 showCoverInArticle: true
+coverInHero: true
+coverPosition: "50% 48%"
 author: "UNESCO-Schule Essen"
 pinnedUntil: 2026-12-22
 draft: false

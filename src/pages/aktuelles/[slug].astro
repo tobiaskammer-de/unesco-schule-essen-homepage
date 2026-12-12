@@ -172,6 +172,19 @@ const related = all
 
 <main id="top">
 
+{entry.data.coverInHero ? (
+  <>
+  <PageHero variant="feature" image={withBase(entry.data.coverImage, BASE)} imageAlt={entry.data.coverAlt}>
+    <Fragment slot="eyebrow">{entry.data.category} · {formatArticleDate(entry.data.date)}</Fragment>
+    <Fragment slot="title">{entry.data.title}</Fragment>
+    <Fragment slot="lede">{entry.data.excerpt}</Fragment>
+  </PageHero>
+  {entry.data.coverPosition && (
+    <style is:inline set:html={`.page-hero__bg{object-position:${entry.data.coverPosition};}`}></style>
+  )}
+  </>
+) : (
+  <>
 <section class="art-hero">
   <div class="container">
     <div class="art-meta">
@@ -192,6 +205,8 @@ const related = all
       </div>
     </div>
   </section>
+)}
+  </>
 )}
 
 <article class="art-body">
