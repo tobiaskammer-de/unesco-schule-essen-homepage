@@ -12,17 +12,17 @@ path:
   title: "Dein Weg zu uns"
   intro: "Kommen Sie vorbei, schreiben Sie uns oder rufen Sie einfach an."
   cards:
-    - kicker: "Tag der offenen Tür"
-      bigDate: "05.12.2026"
+    - kicker: "Infoabend für Eltern der 4. Klassen"
+      bigDate: "20.01.2027"
       bigDateSub: |-
-        Samstag, 10:00 – 14:00 Uhr
-        Steinmetzstraße 9, 45139 Essen
-      text: "Unterricht zum Mitmachen, Gespräche mit Lehrkräften, Schülerinnen und Schülern, Führungen durch die Naturwissenschafts- und Kunsträume. Eine Anmeldung ist nicht nötig."
-      ctaLabel: "Programm und Details"
-      ctaHref: "Tag-der-offenen-Tuer.html"
+        Mittwoch, 19:00 Uhr
+        Aula, Steinmetzstraße 9, 45139 Essen
+      text: "Ihr Kind wird groß. Wir reden drüber: Was ändert sich auf dem Gymnasium? Eingeladen sind alle Eltern, auch wenn Sie noch nicht wissen, wo Sie Ihr Kind anmelden."
+      ctaLabel: "Zur Einladung"
+      ctaHref: "aktuelles/2026-10-29-anmeldung-klasse-5-termin-online-buchen.html"
     - kicker: "Anmeldung Klasse 5"
       title: "Ihr Kind kommt 2027 in die 5. Klasse?"
-      text: "Elterninformationsabend am 20. Januar 2027, Anmeldung im Februar: Auf unserer Anmeldeseite finden Sie alles zum Start am Gymnasium und buchen schon jetzt Ihren Anmeldetermin online."
+      text: "Die Anmeldung findet am 13., 15. und 16. Februar 2027 statt. Auf unserer Anmeldeseite finden Sie alles zum Start am Gymnasium und buchen schon jetzt Ihren Anmeldetermin online."
       ctaLabel: "Jetzt informieren"
       ctaHref: "Anmeldung.html#klasse-5"
     - kicker: "Fragen stellen"
