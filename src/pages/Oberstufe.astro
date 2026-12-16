@@ -56,6 +56,8 @@ const [koordOberstufe, stufeEF] = await Promise.all([
     margin:0 0 4px;
   }
   .ob-lauf .contact .room{color:var(--stein);}
+  .ob-lauf .inner + .inner{margin-top:24px;scroll-margin-top:190px;}
+  .ob-lauf .ob-download{justify-self:start;}
   @media (max-width:960px){
     .ob-lauf .inner{grid-template-columns:1fr;gap:20px;padding:28px 24px;}
     .ob-lauf .icon{margin:0 auto;}
@@ -334,6 +336,19 @@ const [koordOberstufe, stufeEF] = await Promise.all([
           <p class="room"><MailLink email={koordOberstufe.data.email} /></p>
         )}
       </aside>
+    </div>
+
+    {/* Offizielle SVWS-Laufbahnplanung (Schulministerium NRW), liegt unverändert in public/laufbahnplanung/.
+        Update: neues ZIP von github.com/SVWS-NRW/SVWS-Server/releases dort entpacken, LICENSE.txt behalten.
+        Impressum und Datenschutz liest die App aus public/Impressum.md und public/Datenschutz.md. */}
+    <div class="inner" id="weblupo">
+      <div class="icon" aria-hidden="true">✓</div>
+      <div class="body">
+        <span class="kicker">Fächerwahl online</span>
+        <h3>Laufbahnplanung mit WebLuPO</h3>
+        <p>Hier planst du deine Fächer von der EF bis zur Q2 und siehst sofort, ob deine Wahl die Vorgaben für das Abitur erfüllt. Du brauchst dafür deine persönliche Planungsdatei (Endung .lp) aus der Schule. Sie wird nur in deinem Browser geöffnet und nicht ins Internet hochgeladen. Speichere sie nach der Planung wieder auf deinem Gerät.</p>
+      </div>
+      <a href="/laufbahnplanung/index.html" class="ob-download" target="_blank" rel="noopener">WebLuPO öffnen</a>
     </div>
   </div>
 </section>
